@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "mandatory": false,
-  "notes": "MixSwell 2.0.0 - Major Pro Upgrade\n- 5 Skins: New Year, Sakura Cat, Velvet Rose, Gold & Classic.\n- Smart Scan, real-time Vocal Rider & drag-and-drop chain.\n- Dynamic EQ + SILK, 4 Comp models, Soft-Clip + LUFS Limit.\n- 16-ch Dark/Shimmer Verb, Tape/Exciter Drive, Tap BPM Delay.\n- Harmonies, MicroPitch/Dimension Chorus & 4 new Viral FX.\n- Preset Search, Vibe filters, Tune lock & 56 v2.0 presets.",
+  "notes": "MixSwell 2.0.1 - Loudness Parity & Polish\n- Matched SwellComp AUTO gain across Dual, FET, Opto & Vox.\n- Re-calibrated all 56 presets to sit at -12 LUFS in the mix.\n- Refined Smart Scan EQ polish without thinning vocal body.\n- Includes all MixSwell 2.0 skins (New Year holiday default).",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.0/MixSwell-SwellAudio-2.0.0-macOS-universal.pkg",
-      "size": 11880431,
-      "sha256": "b74aa4cd0ea418c87c1a27912adb23520661713373cd99041767cd0da10cdd4a",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.1/MixSwell-SwellAudio-2.0.1-macOS-universal.pkg",
+      "size": 11881859,
+      "sha256": "20b86b665b839d908239f1b44236dbf2215615664405034f8c9eef1933dc88af",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.0/MixSwell-SwellAudio-2.0.0-Windows-x64-Setup.exe",
-      "size": 5387933,
-      "sha256": "4f3a192d3f77e8ce642438486dddbf44ba134b5034c5d9be7d88efb6074562bc",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.1/MixSwell-SwellAudio-2.0.1-Windows-x64-Setup.exe",
+      "size": 5389613,
+      "sha256": "aae06f637887b367386c7ae3bfa95069857caf203ce65df4d8b5910079da4cf3",
       "architectures": [
         "x86_64"
       ]
