@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "mandatory": false,
-  "notes": "MixSwell 2.0.1 - Loudness Parity & Polish\n- Matched SwellComp AUTO gain across Dual, FET, Opto & Vox.\n- Re-calibrated all 56 presets to sit at -12 LUFS in the mix.\n- Refined Smart Scan EQ polish without thinning vocal body.\n- Includes all MixSwell 2.0 skins (New Year holiday default).",
+  "notes": "MixSwell 2.0.2 - Extra EQ Bands & Smooth Octaves\n- SwellEQ: double-click to add up to 8 extra bands (Bell, Shelf, Notch, Cut).\n- SwellEQ: right-click any band for Delete, Shape, Solo & Reset menu.\n- SwellDouble: continuous dropout-free OCT DOWN & OCT UP on every syllable.\n- Includes all MixSwell 2.0 themes (New Year holiday default).",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.1/MixSwell-SwellAudio-2.0.1-macOS-universal.pkg",
-      "size": 11881859,
-      "sha256": "20b86b665b839d908239f1b44236dbf2215615664405034f8c9eef1933dc88af",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.2/MixSwell-SwellAudio-2.0.2-macOS-universal.pkg",
+      "size": 11998048,
+      "sha256": "aedcd7d556db0fadd65b1ebf2979ee0891534f16766f51dcbfe837265b8b7e1c",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.1/MixSwell-SwellAudio-2.0.1-Windows-x64-Setup.exe",
-      "size": 5389613,
-      "sha256": "aae06f637887b367386c7ae3bfa95069857caf203ce65df4d8b5910079da4cf3",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.2/MixSwell-SwellAudio-2.0.2-Windows-x64-Setup.exe",
+      "size": 5403082,
+      "sha256": "eb897b2625005a13f2d228f596364eb131cb5e3f400b9a649edc2704f48cd074",
       "architectures": [
         "x86_64"
       ]
