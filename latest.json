@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "mandatory": false,
-  "notes": "MixSwell 2.0.2 - Extra EQ Bands & Smooth Octaves\n- SwellEQ: double-click to add up to 8 extra bands (Bell, Shelf, Notch, Cut).\n- SwellEQ: right-click any band for Delete, Shape, Solo & Reset menu.\n- SwellDouble: continuous dropout-free OCT DOWN & OCT UP on every syllable.\n- Includes all MixSwell 2.0 themes (New Year holiday default).",
+  "notes": "MixSwell 2.0.3 - Studio DSP & Stability Upgrade\n- SwellDouble: clean anti-aliased OCT UP & smooth consonant transitions.\n- SwellComp: distinct Dual/FET/Opto/Vox models & full bypass at MIX 0%.\n- SwellEQ/De-Ess/Gate/Limit: click-free bands, smarter De-Noise/De-Breath & true peak meter.\n- Delay/Verb/Chorus/LIVE: instant LIVE toggle, fixed SMEAR/DUCK/Shimmer & DAW bypass sync.",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.2/MixSwell-SwellAudio-2.0.2-macOS-universal.pkg",
-      "size": 11998048,
-      "sha256": "aedcd7d556db0fadd65b1ebf2979ee0891534f16766f51dcbfe837265b8b7e1c",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.3/MixSwell-SwellAudio-2.0.3-macOS-universal.pkg",
+      "size": 12079783,
+      "sha256": "e6cb1f148fce46ab0cc1b0ee83d385043a0d30f630121da333a28ba8ed76b513",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.2/MixSwell-SwellAudio-2.0.2-Windows-x64-Setup.exe",
-      "size": 5403082,
-      "sha256": "eb897b2625005a13f2d228f596364eb131cb5e3f400b9a649edc2704f48cd074",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.3/MixSwell-SwellAudio-2.0.3-Windows-x64-Setup.exe",
+      "size": 5411244,
+      "sha256": "e29d9766d36dc0399abe8517fb433339af3d85b52bc3f6f3fee3258f8038e574",
       "architectures": [
         "x86_64"
       ]
