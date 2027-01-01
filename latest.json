@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "2.0.3",
+  "version": "2.1.0",
   "mandatory": false,
-  "notes": "MixSwell 2.0.3 - Studio DSP & Stability Upgrade\n- SwellDouble: clean anti-aliased OCT UP & smooth consonant transitions.\n- SwellComp: distinct Dual/FET/Opto/Vox models & full bypass at MIX 0%.\n- SwellEQ/De-Ess/Gate/Limit: click-free bands, smarter De-Noise/De-Breath & true peak meter.\n- Delay/Verb/Chorus/LIVE: instant LIVE toggle, fixed SMEAR/DUCK/Shimmer & DAW bypass sync.",
+  "notes": "- AI MIX: sing a few lines, get a full mix made for your voice.\n- UNDO and REDO for every move you make.\n- New screens: every module shows what you hear, with less CPU.\n- Better tuning, LIVE, DE-NOISE, DELAY, FX and LIMIT.\n- No more clicks when you switch types or the order.\n- Your projects and presets keep their sound.",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.3/MixSwell-SwellAudio-2.0.3-macOS-universal.pkg",
-      "size": 12079783,
-      "sha256": "e6cb1f148fce46ab0cc1b0ee83d385043a0d30f630121da333a28ba8ed76b513",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.1.0/MixSwell-SwellAudio-2.1.0-macOS-universal.pkg",
+      "size": 13221877,
+      "sha256": "0eb6b788c240dbb79a71911136a54e4b77c6a38588104a70109bc3d0e8cfd335",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.0.3/MixSwell-SwellAudio-2.0.3-Windows-x64-Setup.exe",
-      "size": 5411244,
-      "sha256": "e29d9766d36dc0399abe8517fb433339af3d85b52bc3f6f3fee3258f8038e574",
+      "url": "https://github.com/Vox-Swell/mixswell-updates/releases/download/v2.1.0/MixSwell-SwellAudio-2.1.0-Windows-x64-Setup.exe",
+      "size": 5621019,
+      "sha256": "6e736c48a682a60e9a7188e2e8b62f0966bcc649a04356e918ac0f09d4c896ff",
       "architectures": [
         "x86_64"
       ]
